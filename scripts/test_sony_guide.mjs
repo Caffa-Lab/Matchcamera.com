@@ -8,7 +8,7 @@ import {handleVisit} from '../worker/visitor-stats.js';
 const read=file=>fs.readFile(path.resolve(file),'utf8');
 const data=JSON.parse(await read('public/data/sony-guide.json')),html=await read('public/sony/index.html');
 validateGuide(data);
-assert(data.cards.length>=40&&data.recipes.length>=6,'the guide must include the researched settings and scene examples');
+assert(data.cards.length>=64&&data.recipes.length>=6&&data.manuals.length>=9,'the guide must include the researched settings and scene examples');
 assert.equal(buildGuidePage(data,html),html,'published HTML must be generated from current reviewed content');
 assert.match(html,/<h1>소니 카메라/);
 assert.match(html,/기종·펌웨어·사진\/영상 모드/);
@@ -18,6 +18,19 @@ assert.match(html,/name="viewport"/);
 assert.doesNotMatch(html,/googlesyndication|unpkg\.com|cdn\.jsdelivr\.net/);
 assert((await read('public/sitemap.xml')).includes('<loc>https://matchcamera.com/sony/</loc>'));
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(match=>match[1]);assert.equal(ids.length,new Set(ids).size);
+for(const shortcut of html.matchAll(/href="#([^"]+)"/g))assert(ids.includes(shortcut[1]),'broken guide shortcut '+shortcut[1]);
+assert(html.includes('datetime="'+data.checkedAt+'"'));
+assert(html.includes('data-sony-filter="recent"'));
+assert.equal((html.match(/data-recent="true"/g)||[]).length,data.cards.filter(card=>card.updatedAt===data.checkedAt).length);
+for(const [model,key] of [['ILCE-7RM6','2620'],['ILCE-9M3','2380'],['ZV-E10M2','2430']]){
+  assert.equal(data.manuals.find(m=>m.model===model)?.url,'https://helpguide.sony.net/ilc/'+key+'/v1/ko/index.html');
+}
+const repeated=structuredClone(data);
+repeated.manuals.push(repeated.manuals[0]);
+assert.throws(()=>validateGuide(repeated));
+const badDate=structuredClone(data);
+badDate.cards[0].updatedAt='2099-01-01';
+assert.throws(()=>validateGuide(badDate));
 for(const [category] of CATEGORIES)assert(data.cards.some(card=>card.category===category));
 for(const card of data.cards){assert(html.includes(`id="setting-${card.id}"`));assert(html.includes(card.source.url.replaceAll('&','&amp;')));}
 assert.equal(data.manuals.find(manual=>manual.model==='ILCE-7M5').url,'https://helpguide.sony.net/ilc/2540/v1/ko/index.html','α7 V must not be confused with FX2');
@@ -33,8 +46,8 @@ const visit=await handleVisit(new Request('https://matchcamera.com/api/visits',{
 // Exercise actual UI behavior without relying on copied filter logic.
 const element=()=>({value:'',hidden:false,textContent:'',handlers:{},addEventListener(name,fn){this.handlers[name]=fn;},setAttribute(name,value){this[name]=value;},focus(){this.focused=true;}});
 const elements=new Map(['#sonySearch','#sonyResultCount','#sonyNoResults','#sonyClear','#sonyExpand','#sonyCollapse','#sonyManualSelect','#sonyManualOpen','#sonyCopyStatus'].map(key=>[key,element()]));
-const cards=[{id:'setting-iso',dataset:{category:'exposure'},textContent:'ISO AUTO 최소 속도',open:false,scrollIntoView(){this.scrolled=true;}},{id:'setting-log',dataset:{category:'video'},textContent:'S-Log3 LUT 동영상',open:false,scrollIntoView(){this.scrolled=true;}}];
-const filters=['all','exposure','video'].map(value=>Object.assign(element(),{dataset:{sonyFilter:value}}));
+const cards=[{id:'setting-iso',dataset:{category:'exposure'},textContent:'ISO AUTO 최소 속도',open:false,scrollIntoView(){this.scrolled=true;}},{id:'setting-log',dataset:{category:'video',recent:'true'},textContent:'S-Log3 LUT 동영상',open:false,scrollIntoView(){this.scrolled=true;}}];
+const filters=['all','exposure','video','recent'].map(value=>Object.assign(element(),{dataset:{sonyFilter:value}}));
 const document={querySelector:key=>elements.get(key),querySelectorAll:key=>key==='[data-sony-filter]'?filters:cards,handlers:{},addEventListener(name,fn){this.handlers[name]=fn;}};
 const window={handlers:{},addEventListener(name,fn){this.handlers[name]=fn;}};
 const clipboard=[];
@@ -45,7 +58,14 @@ filters[2].handlers.click();assert.equal(elements.get('#sonyNoResults').hidden,f
 elements.get('#sonyClear').handlers.click();assert.deepEqual(cards.map(card=>card.hidden),[false,false]);
 filters[2].handlers.click();elements.get('#sonyExpand').handlers.click();assert.deepEqual(cards.map(card=>card.open),[false,true]);
 elements.get('#sonyCollapse').handlers.click();assert.equal(cards[1].open,false);
+filters[3].handlers.click();assert.deepEqual(cards.map(c=>c.hidden),[true,false]);
+elements.get('#sonySearch').value='iso';elements.get('#sonySearch').handlers.input();
+assert.equal(elements.get('#sonyExpand').disabled,true);
+assert.equal(elements.get('#sonyNoResults').hidden,false);
 context.location.hash='#setting-iso';window.handlers.hashchange();assert.equal(cards[0].open,true);assert.equal(cards[0].scrolled,true);
+assert.deepEqual(cards.map(c=>c.hidden),[false,false]);
+assert.equal(elements.get('#sonySearch').value,'');
+assert.equal(elements.get('#sonyExpand').disabled,false);
 const option={value:'a7rv',textContent:'α7R V',dataset:{url:'https://helpguide.sony.net/ilc/2230/v1/ko/index.html'}};
 elements.get('#sonyManualSelect').handlers.change({target:{selectedOptions:[option]}});assert.equal(elements.get('#sonyManualOpen').href,option.dataset.url);
 const copyButton={dataset:{copySetting:'setting-iso'}};await document.handlers.click({target:{closest:()=>copyButton}});assert.deepEqual(clipboard,['https://matchcamera.com/sony/#setting-iso']);

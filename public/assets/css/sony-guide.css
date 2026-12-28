@@ -1,4 +1,270 @@
-.sony-page{background:#f6f7fc;color:#252c40}.sony-main{max-width:1300px;padding:42px 0 52px}.sony-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:46px;align-items:center;padding:12px 0 32px}.sony-eyebrow{font-size:11px;color:#796596;font-weight:750;letter-spacing:.08em}.sony-hero h1{font-size:clamp(35px,4.5vw,57px);letter-spacing:-.055em;line-height:1.2;margin:18px 0}.sony-hero>div>p{font-size:17px;line-height:1.85;color:#5d667d;margin:0;word-break:keep-all}.sony-hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px}.sony-primary,.sony-secondary{min-height:44px;padding:11px 17px;font-size:13px;line-height:1.6;font-weight:700;border-radius:10px}.sony-primary{background:#6b52b9;color:#fff}.sony-secondary{color:#64518d;border:1px solid #d9d1e8;background:#fff}.sony-start{padding:27px 30px;background:#fff;border:1px solid #e0d9ee;border-radius:22px;box-shadow:0 12px 28px #56427c07}.sony-start h2{font-size:20px;letter-spacing:-.035em;margin:10px 0 16px}.sony-start ol{margin:0;padding-left:22px;display:grid;gap:12px;font-size:13px;line-height:1.7;color:#59657b}.sony-start li::marker{color:#8e77bc;font-weight:700}.sony-scope{background:#eeebf8;border:1px solid #ded7ee;border-radius:12px;padding:18px 22px;color:#5e5476;font-size:13px;line-height:1.85;margin:0 0 22px}.sony-scope strong{font-size:14px;color:#4d4262}.sony-scope p{margin:5px 0 0}.sony-manual-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.8fr);gap:20px;background:#fff;border:1px solid #e2e3ed;border-radius:16px;padding:22px}.sony-manual-panel h2{font-size:18px;margin:0 0 7px;letter-spacing:-.03em}.sony-manual-panel p{font-size:12px;line-height:1.8;margin:0;color:#69738a}.sony-manual-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}.sony-manual-controls label{grid-column:1/-1;font-size:12px;font-weight:700;color:#636c80}.sony-manual-controls select{min-width:0;width:100%;height:44px;background:white;border:1px solid #d2d5e2;border-radius:9px;padding:0 11px;font-size:14px;color:#2e3649}.sony-manual-controls a{font-size:12px;color:#67508d;line-height:1.6;min-height:44px;display:flex;align-items:center;max-width:170px}.sony-manual-list{grid-column:1/-1;font-size:12px;color:#685681}.sony-manual-list summary{cursor:pointer;min-height:34px;padding:7px 0}.sony-manual-list>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.sony-manual-list a{border:1px solid #e0dae9;border-radius:8px;padding:9px 12px;line-height:1.6;background:#faf8ff}.sony-settings,.sony-scenes{margin-top:44px;scroll-margin-top:96px}.sony-section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:21px;flex-wrap:wrap}.sony-section-head h2{margin:7px 0 0;font-size:26px;line-height:1.5;letter-spacing:-.04em}.sony-checked{font-size:11px;color:#737b8e}.sony-controls{margin-bottom:20px}.sony-search{display:flex;align-items:center;gap:12px;border:1px solid #cfcfe1;border-radius:12px;background:white;min-height:54px;padding:5px 8px 5px 17px}.sony-search>label{font-size:12px;color:#72697f;white-space:nowrap}.sony-search input{border:0;outline:0;flex:1;min-width:0;font-size:15px;padding:8px 0;color:#283449;background:transparent}.sony-search button,.sony-result-tools button{border:1px solid #dfdce9;color:#655676;border-radius:8px;background:#fff;min-height:38px;padding:7px 12px;font-size:12px}.sony-filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.sony-filters button{border:1px solid #dedce9;background:#fff;color:#5f6178;border-radius:40px;padding:9px 13px;font-size:12px;line-height:1.6;min-height:40px}.sony-filters button[aria-pressed=true]{border-color:#7860c0;background:#7860c0;color:#fff}.sony-result-tools{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:17px 0 0}.sony-result-tools>p{font-size:12px;color:#657189;margin:0}.sony-result-tools>div{display:flex;gap:6px}.sony-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;align-items:start}.sony-setting{min-width:0;background:white;border:1px solid #dfdfea;border-radius:14px;overflow:hidden;scroll-margin-top:96px}.sony-setting[hidden]{display:none}.sony-setting>summary{display:flex;gap:12px;align-items:flex-start;padding:20px;cursor:pointer;list-style:none}.sony-setting>summary::-webkit-details-marker{display:none}.sony-setting summary>div{flex:1;min-width:0}.sony-setting-number{color:#a191b8;font-size:11px;font-weight:700;padding-top:3px;flex-shrink:0}.sony-setting-category{font-size:10px;color:#857493;font-weight:700}.sony-setting h3{font-size:16px;line-height:1.6;letter-spacing:-.025em;margin:6px 0 8px;word-break:keep-all;overflow-wrap:anywhere}.sony-setting summary p{font-size:12px;line-height:1.85;color:#68758b;margin:0;word-break:keep-all;overflow-wrap:anywhere}.sony-setting-toggle{width:20px;flex:none;font-size:22px;line-height:1;color:#a08ab5;padding-top:1px}.sony-setting[open] .sony-setting-toggle{transform:rotate(45deg)}.sony-setting[open]{border-color:#bca9dc;box-shadow:0 7px 18px #56457406}.sony-setting-body{border-top:1px solid #eee9f4;padding:19px 20px 21px;font-size:13px;line-height:1.9;color:#526079}.sony-setting-body h4{font-size:12px;color:#4f4365;margin:19px 0 8px}.sony-setting-body ol{padding-left:20px;margin:0}.sony-setting-body li+li{margin-top:7px}.sony-setting-body p{margin:0;overflow-wrap:anywhere}.sony-keywords{display:flex;gap:5px;flex-wrap:wrap}.sony-keywords span{font-size:11px;padding:4px 7px;border-radius:5px;background:#f2eff8;color:#685681;overflow-wrap:anywhere}.sony-tip{border-left:3px solid #9e83d0;background:#f7f4fc;padding:12px 14px;margin-top:17px}.sony-tip strong,.sony-caveat strong{display:block;font-size:11px;margin-bottom:4px}.sony-caveat{background:#fcf6ec;border:1px solid #eedfc4;border-radius:9px;padding:12px 14px;margin-top:12px;color:#80623a}.sony-setting-footer{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:17px;flex-wrap:wrap}.sony-source{font-size:11px;color:#6e528d;text-decoration:underline;text-underline-offset:3px;line-height:1.7}.sony-copy{border:1px solid #dfd6eb;background:white;padding:8px 10px;color:#776086;border-radius:7px;font-size:11px;min-height:36px}.sony-empty{background:white;border:1px dashed #d9cfe9;padding:40px;text-align:center;color:#71647d;line-height:1.8;border-radius:12px}.sony-empty[hidden]{display:none}.sony-scene-intro{font-size:13px;line-height:1.9;color:#697184;max-width:850px;margin:-8px 0 21px}.sony-scene-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.sony-scene{min-width:0;border:1px solid #e0ddec;border-radius:15px;background:white;padding:21px}.sony-scene h3{font-size:18px;letter-spacing:-.025em;line-height:1.5;margin:8px 0 10px}.sony-scene>p{font-size:12px;line-height:1.8;color:#67718a;margin:0}.sony-scene dl{margin:17px 0;display:grid;gap:9px}.sony-scene dl>div{display:grid;grid-template-columns:75px minmax(0,1fr);gap:12px;border-bottom:1px solid #eeeaf5;padding-bottom:9px;font-size:12px;line-height:1.7}.sony-scene dt{color:#918398}.sony-scene dd{margin:0;color:#424b62;overflow-wrap:anywhere}.sony-scene .sony-scene-tip{border-radius:8px;background:#f4f0fa;padding:12px;color:#665474}.sony-scene .sony-scene-caveat{font-size:11px;line-height:1.8;margin-top:12px;color:#89694c}.sony-bottom{margin-top:34px;border-top:1px solid #e0dce8;padding-top:27px}.sony-bottom h2{font-size:19px;letter-spacing:-.025em;margin:0 0 18px}.sony-bottom>div{display:flex;gap:10px;flex-wrap:wrap}.sony-bottom>div a{background:white;border:1px solid #dfd7eb;border-radius:8px;padding:11px;font-size:12px;color:#65507f;min-height:42px}.sony-bottom>p{font-size:11px;color:#7d7d91;line-height:1.8;margin-top:17px}.sony-bottom p a{text-decoration:underline;text-underline-offset:3px}.sony-copy-status{font-size:12px;color:#665078;line-height:1.7;overflow-wrap:anywhere}.sony-page :is(a,button,input,select,summary):focus-visible{outline:3px solid #9d84cf;outline-offset:4px}
-@media(max-width:980px){.sony-hero{gap:26px}.sony-hero h1{font-size:42px}.sony-start{padding:23px}.sony-manual-panel{grid-template-columns:minmax(0,1fr)}.sony-scene-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sony-manual-controls a{max-width:none}}
-@media(max-width:680px){.sony-main{padding-top:27px}.sony-hero{grid-template-columns:minmax(0,1fr);gap:25px}.sony-hero h1{font-size:39px}.sony-hero>div>p{font-size:15px}.sony-start{padding:23px}.sony-start ol{gap:10px}.sony-scope,.sony-manual-panel{padding:18px}.sony-settings,.sony-scenes{margin-top:32px}.sony-section-head h2{font-size:23px}.sony-card-grid{grid-template-columns:minmax(0,1fr)}.sony-scene-grid{grid-template-columns:minmax(0,1fr)}.sony-search{flex-wrap:wrap;gap:4px 9px;padding:10px 10px 10px 14px}.sony-search>label{width:100%;font-size:11px}.sony-search input{font-size:16px}.sony-filters{gap:6px}.sony-filters button{min-height:44px;font-size:11px;padding:8px 11px}.sony-result-tools{gap:8px;align-items:flex-start;flex-wrap:wrap}.sony-result-tools button,.sony-search button{min-height:42px}.sony-setting>summary{padding:18px;gap:10px}.sony-setting-body{padding:17px 18px}.sony-copy{min-height:42px}.sony-manual-controls{grid-template-columns:minmax(0,1fr)}.sony-manual-controls a{min-height:40px}.sony-checked{font-size:10px}}
-@media(max-width:350px){.sony-hero h1{font-size:33px}.sony-hero-actions{gap:9px}.sony-primary,.sony-secondary{font-size:12px;padding:10px 12px}.sony-setting h3{font-size:15px}.sony-setting-number{display:none}.sony-start{padding:19px}.sony-scene{padding:19px}.sony-scene dl>div{grid-template-columns:66px minmax(0,1fr);gap:8px}}
+.sony-page {
+  --ink:#171d33;
+  --copy:#45516a;
+  --sub:#5e6980;
+  --rule:#e0e4ee;
+  --accent:#514bc9;
+  --wash:#eff1fc;
+  background:#f8f9fc;
+  color:var(--ink);
+}
+.sony-main {font-family:Inter,system-ui,"Noto Sans KR","Noto Sans CJK KR",sans-serif;letter-spacing:-.018em;word-break:keep-all;overflow-wrap:anywhere;line-height:1.65}
+.sony-container {width:min(1216px,calc(100% - 88px));margin-inline:auto}
+.sony-main :is(h1,h2,h3,h4,p,ol,dl,dd) {margin:0}
+.sony-main :is(h1,h2,h3,h4) {line-height:1.42;letter-spacing:-.035em}
+.sony-main :is(button,input,select) {letter-spacing:inherit;color:inherit}
+.sony-main :is(a,button,select,summary):focus-visible {outline:3px solid #716dec;outline-offset:3px}
+.sony-main :is(section,article,details)[id] {scroll-margin-block-start:94px}
+.sony-main :is(button,summary) {cursor:pointer}
+.sony-main button {border:0;background:none}
+.sony-main [hidden] {display:none!important}
+.sony-main svg {display:block;flex:none}
+.sony-main :is(.sony-hero-actions,.sony-side,.sony-search) svg {width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sony-hero {background:var(--wash);border-bottom:1px solid #dfe3f1}
+.sony-hero-layout {display:grid;grid-template-columns:1fr minmax(0,1.05fr);align-items:center;gap:4%}
+.sony-lead {padding-block:42px}
+.sony-eyebrow {display:inline-flex;align-items:center;gap:10px;letter-spacing:.115em;font-size:12px;font-weight:750;color:var(--accent)}
+.sony-lead .sony-eyebrow::before {content:"";width:27px;height:2px;background:currentColor}
+.sony-lead h1 {font-size:clamp(42px,4.1vw,58px);letter-spacing:-.045em;font-weight:750;line-height:1.18;margin:12px 0 16px}
+.sony-lead p {font-size:16px;color:var(--copy);line-height:1.75}
+.sony-hero-actions {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.sony-hero-actions a {display:inline-flex;justify-content:center;align-items:center;gap:13px;min-height:46px;padding:10px 18px;font-size:14px;font-weight:700;border-radius:10px}
+.sony-primary {background:var(--accent);color:white}
+.sony-primary:hover {background:#423cb6}
+.sony-secondary {background:white;box-shadow:inset 0 0 0 1px #d7dbed}
+.sony-secondary:hover {color:var(--accent)}
+/* StageShow static-card export. Static markup and fluid sizes keep the example usable without React. */
+.sony-shot {display:block;align-self:end;width:100%;max-width:600px;margin-inline:auto;container-type:inline-size}
+.sony-shot .ss-stage {position:relative;aspect-ratio:560/348;overflow:hidden;line-height:normal;letter-spacing:normal}
+.sony-body {position:absolute;aspect-ratio:1;width:92%;left:8%;top:-17%;background:url('/assets/images/products/sony/sony-sony-e-ilce-7rm5.webp') center / contain no-repeat}
+.sony-shot .ss-card {
+  position:absolute;left:5%;bottom:8%;width:clamp(168px,33%,191px);padding:16px;
+  display:grid;gap:10px;border-radius:12px;background:white;
+  box-shadow:inset 0 0 0 1px #15193612,0 14px 32px -8px #1c285537,0 4px 10px -4px #171c3817;
+}
+.sony-example-name {display:flex;gap:8px;align-items:center;font-weight:700;font-size:14px;line-height:1.5;letter-spacing:-.025em}
+.sony-example-name svg {color:var(--accent);width:20px;height:20px}
+.sony-shot .ss-divider {height:1px;background:#15193615}
+.sony-values {display:grid;gap:8px}
+.sony-shot .ss-row {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;line-height:20px;font-size:12px;white-space:nowrap}
+.sony-shot .ss-row__title {color:#56627a;font-weight:600}
+.sony-value {font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.sony-shot:hover .sony-example-name {color:var(--accent)}
+@container (max-width:484px) {
+  .sony-shot .ss-stage {aspect-ratio:358/218}
+  .sony-body {width:88%;left:12%;top:-11%}
+  .sony-shot .ss-card {left:4%;width:clamp(131px,36.6%,160px);bottom:6.5%;padding:12px}
+  .sony-example-name {font-size:12px;gap:5px}
+  .sony-example-name svg {width:16px;height:16px}
+  .sony-shot .ss-row {line-height:17px;font-size:11px;gap:5px}
+  .sony-values {gap:4px}
+  .sony-value {font-size:12px}
+}
+@container (max-width:330px) {
+  .sony-shot .ss-stage {aspect-ratio:1.52}
+  .sony-body {left:18%;top:-5%}
+  .sony-shot .ss-card {left:2%;width:126px;padding:10px;gap:6px}
+}
+@container (max-width:279px) {
+  .sony-shot .ss-stage {aspect-ratio:1.48}
+  .sony-body {left:20%;width:83%;top:0}
+  .sony-shot .ss-card {bottom:5%}
+}
+/* Controls and manual shortcuts */
+.sony-workspace {display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,28%);gap:36px;padding-top:40px;align-items:start}
+.sony-section-head,.sony-result-tools,.sony-setting-footer {display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.sony-section-head h2 {font-size:26px;font-weight:760}
+.sony-checked {color:var(--sub);font-size:12px;font-variant-numeric:tabular-nums}
+.sony-checked time {margin-left:4px}
+.sony-search {display:flex;gap:12px;align-items:center;background:white;border:1px solid #cbd1df;border-radius:12px;padding:4px 6px 4px 17px;margin:18px 0 13px;box-shadow:0 3px 6px #30345505}
+.sony-search:focus-within {border-color:var(--accent);box-shadow:0 0 0 3px #514bc920}
+.sony-search label {color:var(--sub);cursor:text}
+.sony-search label span,.sony-manual-controls label {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sony-search input {min-width:0;flex:1;font-size:16px;height:46px;padding:0;background:none;border:0;outline:0}
+.sony-search input::placeholder {color:#717b91;font-size:14px}
+.sony-main .sony-search button {border-radius:8px;background:#f1f3f9;min-height:40px;color:var(--copy);font-size:13px;font-weight:600;padding:7px 13px}
+.sony-filters {display:flex;flex-wrap:wrap;gap:7px}
+.sony-main .sony-filters button {border-radius:9px;background:white;border:1px solid #dce0ea;color:var(--copy);padding:7px 11px;font-size:13px;font-weight:570;min-height:40px;white-space:nowrap}
+.sony-main .sony-filters button[data-sony-filter="recent"] {color:var(--accent);font-weight:700}
+.sony-main .sony-filters button:hover,.sony-main .sony-search button:hover {background:#f0efff;color:var(--accent)}
+.sony-main .sony-filters button[aria-pressed="true"] {background:var(--ink);border-color:var(--ink);color:white}
+.sony-result-tools {color:var(--sub);font-size:13px;margin:14px 0 5px}
+.sony-result-tools>div {display:flex;gap:18px}
+.sony-result-tools button {font-weight:570;min-height:42px;padding:0}
+.sony-result-tools button:disabled {opacity:.55}
+.sony-result-tools button:not(:disabled):hover {color:var(--accent);text-decoration:underline}
+.sony-main .sony-empty {padding:48px 18px;text-align:center;border:1px dashed #d6dbe8;border-radius:12px;color:var(--copy);background:white}
+.sony-settings {grid-area:1/1;min-width:0;container-type:inline-size}
+.sony-side {display:grid;grid-area:1/2;gap:20px}
+.sony-side>details>summary {display:flex;align-items:center;justify-content:space-between;gap:6px;list-style:none}
+.sony-side>details>summary::-webkit-details-marker {display:none}
+.sony-side>details>summary::after {content:"";margin-right:3px;flex:none;width:7px;height:7px;border:solid var(--sub);border-width:0 1.6px 1.6px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.sony-side>details[open]>summary::after {transform:rotate(-135deg) translate(-1px,-1px)}
+.sony-manual-panel,.sony-start,.sony-scene {background:white;border:1px solid var(--rule);border-radius:16px;padding:24px}
+.sony-side h2 {display:flex;align-items:center;gap:9px;font-size:18px}
+.sony-side h2 svg {color:var(--accent);width:21px;height:21px}
+.sony-manual-panel p {font-size:13px;line-height:1.8;margin:9px 0 17px;color:var(--sub)}
+.sony-manual-controls select {display:block;width:100%;min-width:0;min-height:46px;font-size:15px;border:1px solid #cdd3e0;border-radius:9px;padding:8px 10px;background:white}
+.sony-manual-controls a,.sony-manual-list summary,.sony-manual-list a {font-size:13px;padding:10px 0;min-height:44px}
+.sony-manual-controls a {display:flex;align-items:center;justify-content:center;text-align:center;border-radius:9px;background:var(--wash);color:#433eb2;font-weight:700;margin:9px 0 14px}
+.sony-manual-controls a:hover {background:#e1e4ff}
+.sony-manual-list {border-top:1px solid var(--rule);color:var(--copy);margin-bottom:0}
+.sony-manual-list a {display:block;color:var(--accent)}
+.sony-start ol {counter-reset:step;list-style:none;padding:0;margin-top:13px;font-size:13px;color:var(--copy)}
+.sony-start li {position:relative;counter-increment:step;padding:10px 0 10px 30px;line-height:1.75}
+.sony-start li+li {border-top:1px solid #eef0f6}
+.sony-start li::before {content:counter(step,decimal-leading-zero);position:absolute;left:0;color:var(--accent);font-size:12px;line-height:23px;font-weight:700;font-variant-numeric:tabular-nums}
+.sony-start a:hover,.sony-manual-list a:hover,.sony-return:hover {color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(min-width:981px) and (min-height:850px) {
+  .sony-side:not(:has(.sony-manual-list[open])) {position:sticky;top:94px}
+}
+/* Each answer expands in the same reading column, without displacing a second column of answers. */
+.sony-card-grid {background:white;border:1px solid var(--rule);border-radius:15px}
+.sony-card-grid:not(:has(.sony-setting:not([hidden]))) {display:none}
+.sony-setting {min-width:0;border-radius:14px}
+.sony-setting:not([hidden])~.sony-setting:not([hidden]) {border-top:1px solid var(--rule);border-top-left-radius:0;border-top-right-radius:0}
+.sony-setting>summary {list-style:none;display:grid;grid-template-columns:28px minmax(0,1fr) 26px;gap:14px;padding:22px 24px;align-items:start;border-radius:inherit}
+.sony-setting>summary::-webkit-details-marker {display:none}
+.sony-setting>summary:hover {background:#f7f8ff}
+.sony-setting-number,.sony-setting-category {color:var(--sub);font-weight:550;font-size:12px}
+.sony-setting-number {line-height:26px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.sony-setting-category {color:var(--accent)}
+.sony-update {display:inline-block;color:#086763;font-size:11px;line-height:1.45;font-weight:650;border-radius:5px;padding:2px 6px;background:#e3f6f2;margin-left:8px;vertical-align:1px}
+.sony-setting h3 {font-size:18px;margin:5px 0 6px}
+.sony-setting summary p {font-size:14px;color:var(--copy);line-height:1.75}
+.sony-setting-toggle {display:grid;place-content:center;width:26px;height:26px;align-self:center;color:var(--sub);font-size:25px;line-height:1;transition:transform .18s ease}
+.sony-setting[open] .sony-setting-toggle {color:var(--accent);transform:rotate(45deg)}
+.sony-setting[open] h3 {color:var(--accent)}
+.sony-setting-body {margin:0 64px 0 66px;padding:20px 0 26px;border-top:1px solid #e6e9f2;font-size:14px;line-height:1.8;color:var(--copy)}
+.sony-setting-body h4 {font-size:14px;color:var(--ink);margin:22px 0 10px}
+.sony-setting-body h4:first-child {margin-top:0}
+.sony-keywords {display:flex;flex-wrap:wrap;gap:6px}
+.sony-keywords span {font-size:13px;background:#f1f3f8;border-radius:6px;padding:3px 9px}
+.sony-setting-body ol {padding-left:20px}
+.sony-setting-body li {padding-left:4px}
+.sony-setting-body li::marker {color:var(--accent);font-weight:650}
+.sony-setting-body li+li {margin-top:7px}
+.sony-tip,.sony-caveat,.sony-scene .sony-scene-tip {margin-top:18px;padding:15px 17px;border-radius:10px;font-size:14px;background:#f0f2ff;color:#373b74}
+.sony-caveat {background:#fff7e9;color:#72502a;margin-top:10px}
+.sony-tip strong,.sony-caveat strong {display:block;font-size:13px;margin-bottom:3px}
+.sony-setting-footer {margin-top:18px;font-size:13px}
+.sony-setting-footer p+p {margin-top:9px}
+.sony-setting-footer small {font-size:12px;color:var(--sub)}
+.sony-source,.sony-bottom p a {color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.sony-main .sony-copy,.sony-bottom>div a {padding:9px 13px;border:1px solid #d7dcea;background:white;min-height:42px;border-radius:8px;font-size:13px;font-weight:620}
+.sony-main .sony-copy:hover,.sony-bottom>div a:hover {color:var(--accent);border-color:var(--accent)}
+.sony-copy-status {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sony-main .sony-copy {min-width:122px}
+.sony-return {display:inline-flex;align-items:center;color:var(--accent);font-weight:650;font-size:14px;min-height:44px}
+.sony-settings>.sony-return {margin-top:12px}
+.sony-empty:not([hidden])~.sony-return {display:none}
+.sony-scenes,.sony-bottom {border-top:1px solid var(--rule);margin-top:38px;padding-top:34px}
+.sony-scene-intro,.sony-bottom p {font-size:14px;color:var(--sub);line-height:1.8}
+.sony-main .sony-scene-intro {margin:8px 0 22px}
+.sony-scene-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sony-scene {font-size:14px;color:var(--copy);line-height:1.8}
+.sony-scene:target {border-color:var(--accent)}
+.sony-scene h3 {font-size:21px;color:var(--ink);margin:3px 0 8px}
+.sony-scene .sony-eyebrow {letter-spacing:0}
+.sony-scene dl {margin-block:18px}
+.sony-scene dl>div {display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid #e8ebf3;font-size:13px}
+.sony-scene dt {font-weight:640}
+.sony-scene .sony-scene-caveat {font-size:13px;color:#705335;margin-top:14px}
+.sony-bottom {padding-bottom:48px}
+.sony-bottom h2 {font-size:21px}
+.sony-bottom>div {display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+.sony-bottom>div a {display:flex;align-items:center}
+.sony-bottom p {font-size:13px}
+@media(max-width:1180px){
+  .sony-container {width:calc(100% - 56px)}
+  .sony-workspace {gap:24px;grid-template-columns:minmax(0,1fr) 284px}
+  .sony-manual-panel,.sony-start,.sony-scene {padding:20px}
+  .sony-setting-body {margin-inline:40px}
+  .sony-main :is(section,article,details)[id] {scroll-margin-block-start:14px}
+}
+@container (min-width:460px) and (max-width:758px) {
+  .sony-filters {display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+  .sony-filters button {grid-column:span 2}
+  .sony-filters button:is(:nth-child(6),:nth-child(7)) {grid-column:span 3}
+  .sony-main .sony-filters button {padding-inline:4px;min-height:44px}
+}
+@media(max-width:980px){
+  .sony-lead {padding-block:30px}
+  .sony-hero-layout {grid-template-columns:.9fr 1.1fr;gap:1%}
+  .sony-shot {width:100%}
+  .sony-lead h1 {font-size:39px}
+  .sony-lead p {font-size:14px}
+  .sony-hero-actions {gap:8px;margin-top:18px}
+  .sony-hero-actions a {font-size:13px;gap:8px;padding-inline:12px}
+  .sony-scene-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sony-workspace {grid-template-columns:minmax(0,1fr);padding-top:26px}
+  .sony-settings {grid-area:auto}
+  .sony-side {grid-area:auto;grid-template-columns:1fr 1fr;align-items:start;gap:12px;min-width:0}
+  .sony-side h2 {font-size:16px}
+  .sony-side>details>summary {min-height:46px}
+  .sony-side>details:not([open]) {padding-block:3px}
+  .sony-side>details[open] {padding-top:4px}
+  .sony-side>details[open]>summary {border-bottom:1px solid var(--rule)}
+  .sony-side>details {border-radius:12px}
+  .sony-side>* {min-width:0}
+  .sony-start li {padding-block:7px}
+  .sony-start,.sony-manual-panel {padding:17px 20px}
+  .sony-main .sony-manual-controls select {font-size:16px}
+}
+@media(max-width:700px){
+  .sony-container {width:calc(100% - 32px)}
+  .sony-hero-layout {display:block}
+  .sony-lead {padding:26px 0 0}
+  .sony-lead h1 {font-size:clamp(32px,9.6vw,43px);margin:8px 0 12px}
+  .sony-eyebrow {font-size:11px}
+  .sony-shot {max-width:440px}
+  .sony-hero-actions {margin-top:15px}
+  .sony-hero-actions a {flex:1;min-height:44px;gap:6px;white-space:nowrap;padding-inline:8px}
+  .sony-side {gap:8px}
+  .sony-side>details[open] {grid-column:1/-1}
+  .sony-side:has(>details[open]) {grid-template-columns:1fr}
+  .sony-side>details:not([open]) {padding-inline:12px}
+  .sony-side>details:not([open]) h2 {font-size:13px;gap:6px}
+  .sony-side>details:not([open]) h2 span span {display:none}
+  .sony-side>details:not([open]) h2 svg {width:17px;height:17px}
+  .sony-workspace {gap:22px;padding-top:18px}
+  .sony-settings {min-width:0}
+  .sony-main .sony-section-head h2 {font-size:21px}
+  .sony-checked {font-size:11px}
+  .sony-search {margin:12px 0;padding-left:12px;gap:8px}
+  .sony-search input::placeholder {font-size:13px}
+  .sony-main .sony-search button {padding-inline:9px}
+  .sony-start li {line-height:2.1}
+  .sony-start li::before {line-height:27px}
+  .sony-filters {gap:6px}
+  .sony-main .sony-filters button {font-size:12px;min-height:44px;padding:6px clamp(5px,2vw,10px)}
+  .sony-result-tools {font-size:12px;margin-top:8px}
+  .sony-result-tools>div {gap:14px}
+  .sony-result-tools button {min-height:44px}
+  .sony-setting>summary {padding:17px;gap:7px;grid-template-columns:minmax(0,1fr) 22px}
+  .sony-setting-number {display:none}
+  .sony-setting-toggle {width:22px}
+  .sony-setting h3 {font-size:16px}
+  .sony-setting summary p,.sony-setting-body,.sony-tip,.sony-caveat {font-size:13px}
+  .sony-setting-body {margin-inline:17px}
+  .sony-scene-grid {grid-template-columns:minmax(0,1fr);gap:12px}
+  .sony-scenes,.sony-bottom {margin-top:23px;padding-top:24px}
+  .sony-scene dl>div {grid-template-columns:60px minmax(0,1fr)}
+  .sony-bottom>div a {width:100%}
+}
+@media(max-width:349px){
+  .sony-container {width:calc(100% - 24px)}
+  .sony-side .sony-manual-panel,.sony-start,.sony-scene {padding:14px}
+  .sony-side {grid-template-columns:1fr}
+  .sony-filters {display:grid;grid-template-columns:1fr 1.22fr 1fr}
+  .sony-main .sony-filters button {padding-inline:1px}
+  .sony-side>details:not([open]) h2 span span {display:inline}
+  .sony-hero-actions a {font-size:12px;gap:3px;padding-inline:4px}
+  .sony-main .sony-hero-actions svg {width:15px;height:15px}
+  .sony-search input::placeholder {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  html:has(.sony-page) {scroll-behavior:auto}
+  .sony-setting-toggle {transition:none}
+}
+.sony-copy-fallback {width:100%;padding:10px;border:1px solid var(--accent);border-radius:8px;font-size:16px}
